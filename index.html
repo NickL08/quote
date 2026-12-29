@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Leinbach Agency | Get an insurance quote</title>
+<style>
+  :root { --ink:#1d2b36; --soft:#51616d; --line:#d5dde2; --bg:#f4f7f8; --card:#fff; --brand:#0b5563; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main, .bar { max-width:640px; margin:0 auto; padding:0 18px; }
+  header { background:var(--brand); color:#fff; padding:16px 0 26px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .name { font-weight:700; }
+  .top button { font:inherit; font-weight:600; min-height:44px; padding:6px 16px; border:2px solid #fff; border-radius:8px; background:transparent; color:#fff; cursor:pointer; }
+  h1 { font-size:1.75rem; line-height:1.2; margin:24px 0 8px; }
+  header p { margin:0; }
+  main { padding-top:20px; padding-bottom:32px; }
+  details, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-bottom:12px; }
+  summary { padding:16px; font-size:1.1rem; font-weight:700; cursor:pointer; }
+  .body { padding:0 16px 16px; }
+  ol, ul { margin:0; padding-left:24px; }
+  li { margin-bottom:8px; }
+  .card { padding:18px 16px; }
+  h2 { font-size:1.25rem; margin:0 0 8px; }
+  .card p { margin:0; }
+  .links a { display:block; text-align:center; font-weight:700; padding:12px; border-radius:8px; margin-top:10px; overflow-wrap:anywhere; background:var(--brand); color:#fff; text-decoration:none; }
+  .note { font-size:.9rem; color:var(--soft); }
+  :focus-visible { outline:3px solid #e29a00; outline-offset:2px; }
+  html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"] { display:none; }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="top">
+    <span class="name">Nick Leinbach Agency</span>
+    <button id="toggle" type="button" lang="es">Español</button>
+  </div>
+  <h1 data-l="en">Get an insurance quote</h1>
+  <h1 data-l="es">Pida una cotización de seguro</h1>
+  <p data-l="en">Buying a car or a home? Call or text Nick to get started.</p>
+  <p data-l="es">¿Va a comprar un auto o una casa? Llame o envíe un mensaje a Nick para empezar.</p>
+</div></header>
+
+<!-- ENGLISH -->
+<main data-l="en">
+  <section class="card">
+    <h2>Contact Nick</h2>
+    <p>Tell Nick who sent you and the date you need coverage.</p>
+    <div class="links"></div>
+  </section>
+  <details>
+    <summary>What to have ready: car</summary>
+    <div class="body">
+      <ul>
+        <li>Name and date of birth of everyone who will drive it</li>
+        <li>Driver's licenses</li>
+        <li>Year, make, model and VIN of the car</li>
+        <li>Your current insurance, if you have any</li>
+        <li>Name and address of the lender, if you have a loan</li>
+        <li>The day you pick up the car</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>What to have ready: home</summary>
+    <div class="body">
+      <ul>
+        <li>Name and date of birth of each buyer</li>
+        <li>Address of the home</li>
+        <li>Year it was built and age of the roof, if you know them</li>
+        <li>Your current insurance, if you have any</li>
+        <li>Name and phone number of your lender</li>
+        <li>Your closing date</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>What happens next</summary>
+    <div class="body">
+      <ol>
+        <li>Nick goes over your options and the price with you.</li>
+        <li>You choose your coverage, sign and make your first payment.</li>
+        <li>Nick confirms when your coverage starts.</li>
+        <li>Nick sends proof of insurance to your lender or dealer.</li>
+      </ol>
+    </div>
+  </details>
+  <p class="note">This page gives general information and does not bind any coverage. You are not covered until Nick confirms it. Don't send card numbers or Social Security numbers by text or email.</p>
+</main>
+
+<!-- ESPAÑOL -->
+<main data-l="es">
+  <section class="card">
+    <h2>Comuníquese con Nick</h2>
+    <p>Dígale quién le recomendó y para qué fecha necesita la cobertura.</p>
+    <div class="links"></div>
+  </section>
+  <details>
+    <summary>Qué debe tener a mano: auto</summary>
+    <div class="body">
+      <ul>
+        <li>Nombre y fecha de nacimiento de todas las personas que lo van a manejar</li>
+        <li>Licencias de manejar</li>
+        <li>Año, marca, modelo y número VIN del auto</li>
+        <li>Su seguro actual, si tiene</li>
+        <li>Nombre y dirección del banco o la financiera, si tiene un préstamo</li>
+        <li>El día en que recoge el auto</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>Qué debe tener a mano: casa</summary>
+    <div class="body">
+      <ul>
+        <li>Nombre y fecha de nacimiento de cada comprador</li>
+        <li>Dirección de la casa</li>
+        <li>Año de construcción y antigüedad del techo, si los sabe</li>
+        <li>Su seguro actual, si tiene</li>
+        <li>Nombre y teléfono del banco o la financiera</li>
+        <li>La fecha de cierre</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>Qué sigue después</summary>
+    <div class="body">
+      <ol>
+        <li>Nick revisa con usted las opciones y el precio.</li>
+        <li>Usted elige su cobertura, firma y hace el primer pago.</li>
+        <li>Nick le confirma cuándo empieza su cobertura.</li>
+        <li>Nick envía el comprobante de seguro a su banco, financiera o concesionario.</li>
+      </ol>
+    </div>
+  </details>
+  <p class="note">Esta página ofrece información general y no pone en vigor ninguna cobertura. Usted no tiene cobertura hasta que Nick se lo confirme. No envíe números de tarjeta ni de Seguro Social por mensaje de texto o correo electrónico.</p>
+</main>
+
+<script>
+  // Business contact info: change it here once and both languages update.
+  const PHONE = "423-207-0099";
+  const EMAIL = "nick@nickleinbachagency.com";
+  const words = {
+    es: { call: "Llamar", text: "Enviar un mensaje de texto", email: "Correo", title: "Pida una cotización de seguro" },
+    en: { call: "Call", text: "Send a text", email: "Email", title: "Get an insurance quote" }
+  };
+  document.querySelectorAll("main").forEach(main => {
+    const w = words[main.dataset.l], box = main.querySelector(".links"), tel = PHONE.replace(/\D/g, "");
+    for (const [label, href] of [[w.call + ": " + PHONE, "tel:" + tel], [w.text, "sms:" + tel], [w.email + ": " + EMAIL, "mailto:" + EMAIL]]) {
+      const a = document.createElement("a");
+      a.href = href; a.textContent = label; box.append(a);
+    }
+  });
+  const toggle = document.getElementById("toggle");
+  function setLang(l) {
+    document.documentElement.lang = l;
+    toggle.textContent = l === "es" ? "English" : "Español";
+    toggle.lang = l === "es" ? "en" : "es";
+    document.title = "Nick Leinbach Agency | " + words[l].title;
+  }
+  toggle.onclick = () => setLang(document.documentElement.lang === "es" ? "en" : "es");
+  // Open in Spanish on phones set to Spanish, otherwise in English.
+  setLang((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+</script>
+</body>
+</html>
